@@ -1,0 +1,12 @@
+{
+    "profiling": {
+        "warmup_iters": 1
+    },
+    "model": {
+        "model_id": "Qwen/Qwen3-VL-7B-Instruct",
+        "precision": "bfloat16"
+    },
+    "data": {
+        "textvqa_subset_size": 100
+    }
+}
